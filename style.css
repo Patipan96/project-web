@@ -46,6 +46,13 @@ p { color: var(--muted); }
 .type { color: var(--gold); display: inline-block; margin-bottom: 1.25rem; font-size: .9rem; font-weight: 800; letter-spacing: .12em; }
 .card-spec { width: 100%; margin: 0 0 1.25rem; padding-top: .8rem; border-top: 1px solid var(--line); }
 .card-spec strong { display: block; color: var(--ink); }
+.pricing-note { max-width: 49rem; }
+.card-price { width: 100%; margin: auto 0 1rem; padding: .85rem 0; border-block: 1px solid var(--line); }
+.card-price strong { display: block; color: var(--gold); font-size: clamp(1.25rem, 2.1vw, 1.6rem); font-variant-numeric: tabular-nums; }
+.card-price span, .card-price small { font-size: .875rem; }
+.card-price small { display: block; color: var(--muted); }
+.card-price a { text-decoration: underline; text-underline-offset: .2em; }
+.card-price + .product-link { margin-top: 0; }
 .product-link { color: var(--gold); text-decoration: underline; text-underline-offset: .3em; margin-top: auto; }
 .process { background: var(--surface); border-block: 1px solid var(--line); }
 .steps { padding: 0; list-style: none; counter-reset: steps; }
