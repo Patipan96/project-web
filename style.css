@@ -44,14 +44,24 @@ p { color: var(--muted); }
 .card, form { padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--line); background: linear-gradient(145deg, #211c15, var(--surface) 65%); }
 .card { display: flex; flex-direction: column; align-items: flex-start; }
 .type { color: var(--gold); display: inline-block; margin-bottom: 1.25rem; font-size: .9rem; font-weight: 800; letter-spacing: .12em; }
+.card-spec { width: 100%; margin: 0 0 1.25rem; padding-top: .8rem; border-top: 1px solid var(--line); }
+.card-spec strong { display: block; color: var(--ink); }
 .product-link { color: var(--gold); text-decoration: underline; text-underline-offset: .3em; margin-top: auto; }
 .process { background: var(--surface); border-block: 1px solid var(--line); }
 .steps { padding: 0; list-style: none; counter-reset: steps; }
 .steps li { counter-increment: steps; border-top: 1px solid var(--line); padding-top: 1rem; }
 .steps li::before { content: counter(steps, decimal-leading-zero); display: block; color: var(--gold); font-weight: 750; margin-bottom: .5rem; }
-.quote { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: start; }
+.quote, .faq { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: start; }
+.faq { border-bottom: 1px solid var(--line); }
+.faq-items { border-top: 1px solid var(--line); }
+.faq-items details { border-bottom: 1px solid var(--line); }
+.faq-items summary { padding: 1rem 0; font-weight: 700; cursor: pointer; }
+.faq-items summary::marker { color: var(--gold); }
+.faq-items p { margin: 0 0 1.25rem; }
+.form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.field-help { margin: 0 0 .65rem; }
 label { display: block; font-weight: 650; margin-bottom: .4rem; }
-select, textarea { width: 100%; margin-bottom: 1rem; padding: .7rem .8rem; border: 1px solid #655642; border-radius: 0; background: var(--bg); color: var(--ink); font: inherit; }
+input, select, textarea { width: 100%; margin-bottom: 1rem; padding: .7rem .8rem; border: 1px solid #655642; border-radius: 0; background: var(--bg); color: var(--ink); font: inherit; }
 textarea { resize: vertical; }
 #result { margin-top: 1.25rem; }
 .status { color: var(--gold); margin: .55rem 0 0; }
@@ -66,8 +76,11 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem; color: var(--
   .hero-content { padding-block: 2rem 2.75rem; }
   .hero-image { inset: 0 0 auto; width: 100%; height: 62%; }
   .hero::after { background: linear-gradient(0deg, #100f0e 17%, #100f0e 35%, #100f0e6b 60%, transparent 85%); }
-  .grid, .quote { grid-template-columns: 1fr; }
+  .grid, .quote, .faq { grid-template-columns: 1fr; }
   .footer { flex-wrap: wrap; }
+}
+@media (max-width: 420px) {
+  .form-row { grid-template-columns: 1fr; gap: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
