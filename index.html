@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VOLTARA ตู้ไฟฟ้าสำหรับโรงงาน อาคาร และโครงการ ดูประเภทตู้และเตรียมข้อมูลขอใบเสนอราคา">
+<title>VOLTARA | ตู้ไฟฟ้าสำหรับทุกโครงการ</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="wrap bar">
+    <a class="brand" href="#home"><span class="mark" aria-hidden="true">ϟ</span><span>VOLTARA<small>ELECTRICAL SYSTEMS</small></span></a>
+    <nav aria-label="เมนูหลัก"><a href="#products">สินค้า</a><a href="#process">ขั้นตอนสั่งซื้อ</a><a class="button outline" href="#quote">ขอใบเสนอราคา</a></nav>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <img class="hero-image" src="assets/switchgear.jpg" alt="ภาพประกอบตู้สวิตช์เกียร์สีเทาเข้ม เปิดให้เห็นอุปกรณ์ภายใน" fetchpriority="high">
+    <div class="wrap hero-content">
+      <p class="eyebrow">ตู้ไฟฟ้าสำหรับงานอุตสาหกรรม</p>
+      <h1>ตู้ไฟฟ้า<br><em>ที่ตรงกับงานคุณ</em></h1>
+      <p class="intro">เลือกตู้จ่ายไฟและตู้ควบคุมให้เหมาะกับโรงงาน อาคาร และโครงการของคุณ</p>
+      <div class="actions"><a class="button primary" href="#products">ดูประเภทตู้ไฟฟ้า</a><a class="button outline" href="#quote">ขอใบเสนอราคา</a></div>
+    </div>
+  </section>
+  <section class="section wrap" id="products">
+    <p class="eyebrow">PRODUCT RANGE</p>
+    <h2>เลือกตู้ไฟฟ้าตามการใช้งาน</h2>
+    <div class="grid">
+      <article class="card"><span class="type">MDB</span><h3>ตู้จ่ายไฟหลัก</h3><p>รับไฟเข้าหลักและกระจายไปยังวงจรย่อยในอาคารหรือโรงงาน</p><a class="product-link" href="#quote" data-product="MDB">ขอราคาตู้ MDB</a></article>
+      <article class="card"><span class="type">DB</span><h3>ตู้จ่ายไฟย่อย</h3><p>กระจายไฟไปยังวงจรแสงสว่าง เต้ารับ หรืออุปกรณ์ในแต่ละพื้นที่</p><a class="product-link" href="#quote" data-product="DB">ขอราคาตู้ DB</a></article>
+      <article class="card"><span class="type">CONTROL</span><h3>ตู้ควบคุม</h3><p>รวมอุปกรณ์สั่งงานและควบคุมเครื่องจักร ปั๊ม หรือมอเตอร์</p><a class="product-link" href="#quote" data-product="CONTROL">ขอราคาตู้ควบคุม</a></article>
+    </div>
+  </section>
+  <section class="process section" id="process">
+    <div class="wrap">
+      <p class="eyebrow">ORDER PROCESS</p>
+      <h2>จากรายละเอียดงานถึงใบเสนอราคา</h2>
+      <ol class="grid steps">
+        <li><h3>แจ้งลักษณะงาน</h3><p>ระบุประเภทตู้ จำนวน และพื้นที่ติดตั้ง พร้อมแนบแบบไฟฟ้าในข้อความที่ส่งให้ฝ่ายขายหากมี</p></li>
+        <li><h3>คุยรายละเอียดตู้</h3><p>ยืนยันขนาดตู้ รายการอุปกรณ์ และเงื่อนไขของโครงการกับฝ่ายขาย</p></li>
+        <li><h3>ตรวจใบเสนอราคา</h3><p>ตรวจรายการสินค้าและกำหนดส่งมอบก่อนยืนยันคำสั่งซื้อ</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="section wrap quote" id="quote">
+    <div><p class="eyebrow">REQUEST A QUOTE</p><h2>ขอใบเสนอราคา</h2><p>กรอกข้อมูลโครงการเพื่อสร้างข้อความสำหรับส่งให้ฝ่ายขาย</p></div>
+    <form id="quote-form">
+      <label for="product">ประเภทตู้ไฟฟ้า</label>
+      <select id="product" required>
+        <option value="">เลือกประเภทตู้</option>
+        <option value="MDB">ตู้จ่ายไฟหลัก (MDB)</option>
+        <option value="DB">ตู้จ่ายไฟย่อย (DB)</option>
+        <option value="CONTROL">ตู้ควบคุม</option>
+        <option value="อื่น ๆ">อื่น ๆ / ยังไม่แน่ใจ</option>
+      </select>
+      <label for="details">รายละเอียดโครงการ</label>
+      <textarea id="details" rows="4" placeholder="เช่น ตู้ MDB 1 ตู้ สำหรับโรงงาน" required></textarea>
+      <button class="button primary" type="submit">สร้างข้อความขอราคา</button>
+      <div id="result" hidden>
+        <label for="message">ข้อความสำหรับส่งให้ฝ่ายขาย</label>
+        <textarea id="message" rows="5" readonly></textarea>
+        <button class="button outline" type="button" id="copy">คัดลอกข้อความ</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="#home"><span class="mark" aria-hidden="true">ϟ</span>VOLTARA</a><span>ตู้ไฟฟ้าสำหรับโรงงาน อาคาร และโครงการ</span></div></footer>
+</body>
+</html>
